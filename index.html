@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neville Akoth | Animation Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="stage" aria-hidden="true">
+      <div class="ball"></div>
+      <div class="shadow"></div>
+    </div>
+    <h1>I make things move.</h1>
+    <p>3D animator and motion designer.</p>
+    <a class="btn" href="#contact">Get In Touch</a>
+  </header>
+
+  <main>
+    <section id="work">
+      <h2>Selected pieces</h2>
+      <div id="gallery" class="gallery"></div>
+    </section>
+
+    <section id="contact">
+      <h2>Get in touch</h2>
+      <form id="contactForm" novalidate>
+        <label>Name
+          <input type="text" id="visitorName" placeholder="Your name">
+        </label>
+        <label>Email
+          <input type="text" id="visitorEmail" placeholder="you@example.com">
+        </label>
+        <label>Number of animations
+          <input type="number" id="pieceCount" value="1">
+        </label>
+        <label>Inquiry type
+          <select id="inquiryType">
+            <option value="">Choose one...</option>
+            <option value="hire">Hire me</option>
+            <option value="critique">Critique my work</option>
+            <option value="collaborate">Collaborate</option>
+          </select>
+        </label>
+
+        <!-- Follow-up field: filled in by script.js depending on inquiryType -->
+        <div id="followUp"></div>
+
+        <label class="check">
+          <input type="checkbox" id="rushDelivery"> Need a quick response
+        </label>
+
+        <p id="errors" class="errors" role="alert"></p>
+        <button type="submit" class="btn">Send message</button>
+      </form>
+
+      <div id="response" class="response" hidden></div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Neville Akoth</footer>
+  <script src="script.js"></script>
+</body>
+</html>
